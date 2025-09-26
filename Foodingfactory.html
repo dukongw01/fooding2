@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fooding Factory Copy</title>
+    <!--css 파일-->
+    <link rel="stylesheet" href="Foodingfactory.css">
+    <!-- 폰트 어썸 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    
+    <!-- container start -->
+     <div class="container">
+        <header> <!-- header start-->
+            <div class="top">
+                <ul class="singup"> <!--최상단-->
+                    <li><a href="Foodingfactory_login.html">로그인</a></li>
+                    <li><a href="#">회원가입</a></li>
+                    <li><a href="#">주문조회</a></li>
+                    <li><a href="#">고객센터</a></li>
+                </ul>
+            </div>
+            <div class="logo"> <!-- 로고 영역-->
+                <img src="img/n_fd_logo.gif" alt="#none">
+                <div class="search"> <!--검색바-->
+                    <input type="text" placeholder="매장운영이 쉬워지는 식자재몰, 푸딩팩토리" onfocus="this.placeholder=''" onblur="this.placeholder='매장운영이 쉬워지는 식자재몰, 푸딩팩토리'">
+                    <button type="button"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+                <div class="singup2"> <!-- 마이페이지 아이콘-->
+                    <ul class="icon">
+                        <li><a href="#"><i class="fa-regular fa-user"></i></a></li>
+                        <li><a href="#"><i class="fa-solid fa-cart-shopping"></a></i></li>
+                        <li><a href="#"><i class="fa-regular fa-truck"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="menubar"> <!-- 상단 메뉴 카테고리 -->
+                <ul class="a-menu">
+                    <li><a href="#"><i class="fa-solid fa-bars"></i><span>카테고리</span></a></li>
+                    <li><a href="#">신상품</a></li>
+                    <li><a href="#">베스트</a></li>
+                    <li><a href="#">할인특가</a></li>
+                    <li><a href="#"><i class="fa-solid fa-star"></i>출시예정</a></li>
+                    <li><a href="#">입점브랜드</a></li>
+                    <li><a href="#">이벤트</a></li>
+                    <li><a href="#">레시피</a></li>
+                </ul>
+                <ul class="b-menu">
+                    <li><a href="#">#디자인센터</a></li>
+                </ul>
+            <div class="hdend"> <!-- 헤더 최하단 : 카테고리-->
+                <h3><span>|</span>치킨</h3>
+                <div class="s_menu">
+                    <p>HOME</p>
+                    <span>></span>
+                    <p>튀김/치킨</p>
+                    <span>></span>
+                    <p>치킨</p>
+                </div>
+            </div>
+            </div>
+        </header> <!-- header end -->
+        <div class="main"> <!-- 섹션 전체 영역 -->
+            <div class="side"> <!-- 사이드 메뉴 -->
+                <aside>
+                    <ul class="side_a">
+                        <h4>카테고리</h4>
+                        <p>튀김/치킨<i class="fa-solid fa-chevron-down"></i></p>
+                        <li>치킨</li>
+                        <li>돈까스/탕수육/까스류</li>
+                        <li>감자튀김/농산물튀김</li>
+                        <li>새우/오징어/해물튀김</li>
+                        <li>치즈스틱/치즈볼/고로케</li>
+                        <li>이색튀김/전류</li>
+                    </ul>
+                    <hr class="hr_hr">
+                    <ul class="side_b">
+                        <p>푸딩프렙 NEW!</p>
+                        <li>소분팩/소재 전용관</li>
+                        <li>국물 요리</li>
+                        <li>구이/볶음</li>
+                        <li>떡볶이/분식</li>
+                        <li>피자</li>
+                        <li>즉석 간편식</li>
+                        <li>샤베트/유제품</li>
+                        <li>밀키트/반찬</li>
+                        <li>베이커리/디저트</li>
+                        <li>마른 안주/스낵</li>
+                        <li>소스/시즈닝</li>
+                        <li>정육/육가공</li>
+                        <li>농·수산 가공</li>
+                        <li>커피/음료 베이스</li>
+                        <li>배달/매장 비품</li>
+                        <li>무인머신</li>
+                    </ul>
+                    <hr class="hr_hr">
+                    <ul class="side_c">
+                        <p>정렬방식</p>
+                        <li><label for="radio"><input type="radio" id="radio" checked>추천순</label></li>
+                        <li><label for="radio2"><input type="radio" id="radio2">판매인기순</label></li>
+                        <li><label for="radio3"><input type="radio" id="radio3">낮은가격순</label></li>
+                        <li><label for="radio4"><input type="radio" id="radio4">높은가격순</label></li>
+                        <li><label for="radio5"><input type="radio" id="radio5">상품평순</label></li>
+                        <li><label for="radio6"><input type="radio" id="radio6">등록일순</label></li>
+                        <li><label for="radio7"><input type="radio" id="radio7">평점순</label></li>
+                    </ul>
+                    <hr class="hr_hr">
+                    <ul class="side_d">
+                        <p>보관방법</p>
+                        <li><label for="radio8"><input type="radio" id="radio8">냉동(-18˚C이하)</label></li>
+                        <li><label for="radio9"><input type="radio" id="radio9">냉장(0~10˚C)</label></li>
+                        <li><label for="radio10"><input type="radio" id="radio10">실온(1~35˚C)</label></li>
+                    </ul>
+                    <hr class="hr_hr">
+                    <ul class="side_e">
+                        <p>조리방법</p>
+                        <li><label for="radio11"><input type="radio" id="radio11">전자렌지</label></li>
+                        <li><label for="radio12"><input type="radio" id="radio12">에어프라이</label></li>
+                        <li><label for="radio13"><input type="radio" id="radio13">유탕기</label></li>
+                        <li><label for="radio14"><input type="radio" id="radio14">팬조리</label></li>
+                        <li><label for="radio15"><input type="radio" id="radio15">오븐</label></li>
+                        <li><label for="radio16"><input type="radio" id="radio16">해동후섭취/즉시섭취</label></li>
+                    </ul>
+                </aside>
+            </div> <!-- 사이드 메뉴 끝-->
+            <section> <!--상품 영역-->
+                <div class="t_text">
+                    <p>총<span>29</span>개 상품</p>
+                    <select name="pgnum" id="pgnum">
+                        <option value="40" selected>40개씩 보기</option>
+                        <option value="60">60개씩 보기</option>
+                        <option value="80">80개씩 보기</option>
+                    </select>
+                </div>
+                <div class="chiklist">
+                    <!-- 상품 붙여넣은 영역 -->
+                    <div class="fd_list"> <!-- 상품 리스트 -->
+                        <div class="list"> <!--이미지 영역-->
+                            <a href="#none" class="listimg">
+                                <img src="img/1000001717_detail_061.jpg" alt="#none">
+                                <a href="#none"><i class="fa-solid fa-square-plus"></i></a>
+                            </a>
+                        </div>
+                        <div class="list-dl"> <!-- 상품 설명-->
+                            <p class="prubi">푸딩 팩토리</p>
+                            <p class="ptitle">사세 버팔로윙 1Kg_단종</p>
+                            <p class="psale"></p>
+                            <p class="ptotal"><span class="percent"></span><strong>18,900</strong>원</p>
+                        </div>
+                        <div class="list"> <!--이미지 영역-->
+                            <a href="#none" class="listimg">
+                                <img src="img/1000001179_detail_028.jpg" alt="#none">
+                                <a href="#none"><i class="fa-solid fa-square-plus"></i></a>
+                            </a>
+                        </div>
+                        <div class="list-dl"> <!-- 상품 설명-->
+                            <p class="prubi">푸딩 팩토리</p>
+                            <p class="ptitle">크리스피 닭껍질튀김 1Kg_중량,맛UP!</p>
+                            <p class="psale"></p>
+                            <p class="ptotal"><span class="percent"></span><strong>9,900</strong>원</p>
+                        </div>
+                        <div class="list"> <!--이미지 영역-->
+                            <a href="#none" class="listimg">
+                                <img src="img/1000002263_detail_059.jpg" alt="#none">
+                                <a href="#none"><i class="fa-solid fa-square-plus"></i></a>
+                            </a>
+                        </div>
+                        <div class="list-dl"> <!-- 상품 설명-->
+                            <p class="prubi">푸딩 팩토리</p>
+                            <p class="ptitle">한입치킨 데리야끼맛 180g_렌지용 양념치킨,편의점,마트,PC방 인기</p>
+                            <p class="psale"></p>
+                            <p class="ptotal"><span class="percent"></span><strong>4,900</strong>원</p>
+                        </div>
+                    </div>
+                    <div class="fd_list"> <!-- 상품 리스트 -->
+                        <div class="list"> <!--이미지 영역-->
+                            <a href="#none" class="listimg">
+                                <img src="img/1000001724_detail_050.jpg" alt="#none">
+                                <a href="#none"><i class="fa-solid fa-square-plus"></i></a>
+                            </a>
+                        </div>
+                        <div class="list-dl"> <!-- 상품 설명-->
+                            <p class="prubi">푸딩 팩토리</p>
+                            <p class="ptitle">사세 순살치킨가라게 1Kg</p>
+                            <p class="psale"></p>
+                            <p class="ptotal"><span class="percent"></span><strong>14,900</strong>원</p>
+                        </div>
+                        <div class="list"> <!--이미지 영역-->
+                            <a href="#none" class="listimg">
+                                <img src="img/1000000912_detail_071.jpg" alt="#none">
+                                <a href="#none"><i class="fa-solid fa-square-plus"></i></a>
+                            </a>
+                        </div>
+                        <div class="list-dl"> <!-- 상품 설명-->
+                            <p class="prubi">푸딩 팩토리</p>
+                            <p class="ptitle">옛날통닭 600g x 2팩(6호)_(보냉팩set)_옛날치킨,시장통닭</p>
+                            <p class="psale"></p>
+                            <p class="ptotal"><span class="percent"></span><strong>19,900</strong>원</p>
+                        </div>
+                        <div class="list"> <!--이미지 영역-->
+                            <a href="#none" class="listimg">
+                                <img src="img/1000002264_detail_021.jpg" alt="#none">
+                                <a href="#none"><i class="fa-solid fa-square-plus"></i></a>
+                            </a>
+                        </div>
+                        <div class="list-dl"> <!-- 상품 설명-->
+                            <p class="prubi">푸딩 팩토리</p>
+                            <p class="ptitle">한입치킨 양념치킨맛 180g_렌지용 양념치킨,편의점,마트,PC방 인기</p>
+                            <p class="psale"></p>
+                            <p class="ptotal"><span class="percent"></span><strong>4,900</strong>원</p>
+                        </div>
+                    </div>
+                    <div class="fd_list"> <!-- 상품 리스트 -->
+                        <div class="list"> <!--이미지 영역-->
+                            <a href="#none" class="listimg">
+                                <img src="img/1000001716_detail_089.jpg" alt="#none">
+                                <a href="#none"><i class="fa-solid fa-square-plus"></i></a>
+                            </a>
+                        </div>
+                        <div class="list-dl"> <!-- 상품 설명-->
+                            <p class="prubi">푸딩 팩토리</p>
+                            <p class="ptitle">사세 버팔로스틱 1Kg_단종</p>
+                            <p class="psale"></p>
+                            <p class="ptotal"><span class="percent"></span><strong>14,900</strong>원</p>
+                        </div>
+                        <div class="list"> <!--이미지 영역-->
+                            <a href="#none" class="listimg">
+                                <img src="img/1000001722_detail_067.jpg" alt="#none">
+                                <a href="#none"><i class="fa-solid fa-square-plus"></i></a>
+                            </a>
+                        </div>
+                        <div class="list-dl"> <!-- 상품 설명-->
+                            <p class="prubi">푸딩 팩토리</p>
+                            <p class="ptitle">크리스피 치킨가라아게 1Kg_사세</p>
+                            <p class="psale"></p>
+                            <p class="ptotal"><span class="percent"></span><strong>13,500</strong>원</p>
+                        </div>
+                        <div class="list"> <!--이미지 영역-->
+                            <a href="#none" class="listimg">
+                                <img src="img/1000001725_detail_066.jpg" alt="#none">
+                                <a href="#none"><i class="fa-solid fa-square-plus"></i></a>
+                            </a>
+                        </div>
+                        <div class="list-dl"> <!-- 상품 설명-->
+                            <p class="prubi">푸딩 팩토리</p>
+                            <p class="ptitle">사세 치킨텐더 1Kg</p>
+                            <p class="psale"></p>
+                            <p class="ptotal"><span class="percent"></span><strong>14,900</strong>원</p>
+                        </div>
+                    </div>
+                    <div class="fd_list"> <!-- 상품 리스트 -->
+                        <div class="list"> <!--이미지 영역-->
+                            <a href="#none" class="listimg">
+                                <img src="img/1000000421_detail_099.jpg" alt="#none">
+                                <a href="#none"><i class="fa-solid fa-square-plus"></i></a>
+                            </a>
+                        </div>
+                        <div class="list-dl"> <!-- 상품 설명-->
+                            <p class="prubi">푸딩 팩토리</p>
+                            <p class="ptitle">닭똥집 후라이드 1Kg</p>
+                            <p class="psale"></p>
+                            <p class="ptotal"><span class="percent"></span><strong>12,900</strong>원</p>
+                        </div>
+                        <div class="list"> <!--이미지 영역-->
+                            <a href="#none" class="listimg">
+                                <img src="img/1000001782_detail_044.jpg" alt="#none">
+                                <a href="#none"><i class="fa-solid fa-square-plus"></i></a>
+                            </a>
+                        </div>
+                        <div class="list-dl"> <!-- 상품 설명-->
+                            <p class="prubi">푸딩 팩토리</p>
+                            <p class="ptitle">케이준 치킨텐더 1Kg</p>
+                            <p class="psale"></p>
+                            <p class="ptotal"><span class="percent"></span><strong>13,900</strong>원</p>
+                        </div>
+                        <div class="list"> <!--이미지 영역-->
+                            <a href="#none" class="listimg">
+                                <img src="img/1000002174_detail_087.jpg" alt="#none">
+                                <a href="#none"><i class="fa-solid fa-square-plus"></i></a>
+                            </a>
+                        </div>
+                        <div class="list-dl"> <!-- 상품 설명-->
+                            <p class="prubi">푸딩 팩토리</p>
+                            <p class="ptitle">CJ쉐프솔루션_고추송송순살치킨2Kg</p>
+                            <p class="psale"></p>
+                            <p class="ptotal"><span class="percent"></span><strong>32,900</strong>원</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 붙여넣기 끝 -->
+            </div>
+        </section> <!--상품 영역 끝-->
+        <div class="page">
+            <input type="button" value="1" checked>
+            <input type="button" value="2">
+            <input type="button" value="3">
+        </div>
+        </div> <!-- 섹션 전체 영역 끝-->
+    </div> <!-- container end -->
+    <footer> <!--footer start -->
+        <div class="ft-top">
+            <div class="ft-block">
+                <div class="ft-a">
+                    <ul>
+                        <li>회사소개</li>
+                        <li>·</li>
+                        <li>이용약관</li>
+                        <li>·</li>
+                        <li>쇼핑몰이용안내</li>
+                        <li>·</li>
+                        <li>개인정보처리방침</li>
+                    </ul>
+                </div>
+                <div class="ft-b">
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i>입점매장 안내</li>
+                        <li><i class="fa-regular fa-handshake"></i>상품제휴</li>
+                        <li><i class="fa-solid fa-hand-holding-heart"></i>입점신청</li>
+                        <li><i class="fa-solid fa-pen-to-square"></i>촬영·디자인 의뢰</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="ft-block2">
+                <div class="ft-c">
+                    <h4>주식회사 더나음</h4>
+                    <p>대표 : 김선국    사업자 등록번호 : 132-86-30090    
+                        통신판매업 신고 : 제2017-별내-0243호[사업자정보확인] <br/>
+                        본사 : 경기도 남양주시 송산로339번길 4-16 2,3층    
+                        물류 : 경기도 남양주시 진건읍 독정로성지2길 36-11 (진건읍) <br>
+                        고객센터 : 1599-7988    팩스 : 031-575-1722    
+                        개인정보관리책임자 : 김선국    Hosting by NHNGODO</p>
+                    <p>Copyright 2014. www.foodingfactory.com All rights reserved.</p>
+                </div>
+                <div class="ft-call">
+                    <div class="ft-call2">
+                        <h3>고객상담센터
+                            <span class="cnb">1599-7988</span><button>1:1문의하기</button>
+                        </h3>
+                        <p>평일 10:00 ~ 17:00 (점심시간 12:00 ~ 13:00)</p>
+                        <p>주말  ·  공휴일 휴무</p>
+                        <hr/> <!--구분선-->
+                        <div class="ft-cash">    
+                            <p>무통장 입금안내</p>
+                            <button>은행별 계좌번호</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="ft-end">
+                <div class="darkgray">
+                    <p>주식회사 더나음이 운영하는 푸딩팩토리 홈페이지 內 이미지 및 모든 컨텐츠 등은 저작권등록 제C-2017-012413호에 등록 되어 있으며 저작권 법 및 콘텐츠 산업진흥법에 의해 보호받고 있습니다.<br/>
+                        따라서 홈페이지 내의 컨텐츠와 이미지를 무단 도용하여 상업적으로 이용하시는 경우 사전 예고없이 민.형사상 책임을 물을 수 있습니다.</p>
+                </div>
+                <div class="kcp">
+                    <p>고객님은 안전거래를 위해 현금 등으로 결제시 저희 쇼핑몰에서 가입한 PG 사의 구매안전서비스를 이용하실 수 있습니다.
+                    <br/>NHN KCP 에스크로<button>서비스가입사실확인</button></p>
+                    <img src="img/fee4e47f3e4c529b1f2c751035a4492c_42374.gif" alt="#none">
+                </div>
+            </div>
+        </div>
+    </footer> <!-- footer end -->
+</body>
+</html>

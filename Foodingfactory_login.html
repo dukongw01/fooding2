@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fooding Factory Copy</title>
+    <!-- 폰트 어썸 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        body{
+            width:800px;
+            margin: 30px auto;
+            padding: 30px;
+        }
+        .loginform{ 
+            width: 750px;
+            height: 800px;
+            display: flex;
+            position: relative;
+        }
+        .loginform form{
+            width: 435px;
+            list-style: none;
+        }
+        .loginform form .login h2{ /* 로그인 글씨 */
+            font-weight: 500;
+        }
+        .loginform form .login{
+            list-style: none;
+        }
+        .loginform form .login li input[type="text"]{ /* id / password */
+            margin-bottom: 8px;
+            padding: 15px;
+            width: 320px;
+            height: 20px;
+            border: none;
+            border-radius: 5px;
+            outline: none;
+            background-color: #eeee;
+        }
+        .loginform form .login button[type="button"]{ /* 로그인 버튼 */
+            margin-top: 10px;
+            width: 350px;
+            height: 50px;
+            border: none;
+            color: white;
+            font-size: 16px;
+            background-color: #13bb97;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .loginform form .login button[type="button"]:hover{
+            background-color: #159e80;
+        }
+        .loginform form .login .check{ /* 아이디 저장, 자동 로그인 */
+            display: flex;
+            gap: 20px;
+            font-size: 13px;
+        }
+        .loginform form .login .check li label{
+            align-items: center;
+            display: flex;
+            color: #333;
+            cursor: pointer;
+        }
+        .loginform form .login .check li input[type="checkbox"]{
+            width: 20px;
+            height: 20px;
+            margin-right: 5px;
+        }
+        .loginform form .finder{ /* 아이디 찾기 회원가입*/
+            display: flex;
+            list-style: none;
+            justify-content: center;
+            font-size: 14px;
+            color: #555;
+            padding: 0;
+            cursor: pointer;
+        }
+        .loginform form .finder p:hover{
+            font-weight: 500;
+            color: #333;
+        }
+        .loginform form .finder>li span{
+            margin: 5px;
+            color: #bbbbbb;
+            font-size: 12px;
+        }
+
+        .loginform form fieldset { /* 간편 로그인 */
+            border: none;
+            border-top: 1px solid #bbbbbb;
+            text-align: center;
+            margin-left: 40px;
+            margin-right: 40px;
+        }
+        .loginform form fieldset legend{
+            padding: 15px;
+            color: #555;
+        }
+        .loginform form fieldset .sns-icon{
+            list-style: none;
+            margin: 0 auto;
+            padding: 0;
+        }
+        .loginform form fieldset .sns-icon li{
+            display: inline-flex;
+            width: 50px;
+            height: 50px;
+            font-size: 20px;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50px;
+        }
+        .loginform form fieldset .sns-icon li:hover{
+            border-radius: 15px;
+        }
+        .loginform form fieldset .sns-icon #kaka{ /* 간편 카카오 */
+            background-color: #ffe81a;
+            cursor: pointer;
+        }
+        .loginform form fieldset .sns-icon #kaka i{
+            color: black;
+        }
+        .loginform form fieldset .sns-icon #naver{
+            background-color: #27ce27;
+            cursor: pointer;
+        }
+        .loginform form fieldset .sns-icon #naver i{ /* 간편 네이버 */
+            color: white;
+        }
+        .loginform form fieldset .sns-icon #apple{ /* 간편 애플 */
+            background-color: white;
+            font-size: 25px;
+            border: 1px solid #d6d6d6;
+            cursor: pointer;
+        }
+        .loginform form fieldset .sns-icon #apple i{
+            color: black;
+        }
+        .loginform form .nolog{ /* 비회원 주문조회 */
+            list-style: none;
+            margin: 0 auto;
+        }
+        .loginform form .nolog h4{
+            font-weight: 400;
+        }
+        .loginform form .nolog input{
+            margin-bottom: 8px;
+            padding: 15px;
+            width: 320px;
+            height: 20px;
+            border: none;
+            border-radius: 5px;
+            outline: none;
+            background-color: #eeee;
+        }
+        .loginform form .nolog button[type="submit"]{ /* 확인 버튼 */
+            margin-top: 10px;
+            width: 350px;
+            height: 50px;
+            border: 1px solid #13bb97;
+            color:#13bb97;
+            font-size: 16px;
+            background-color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .loginform form .nolog button[type="submit"]:hover{
+            background-color: #ebfffa;
+        }
+        .loginform form .nolog p{
+            margin-right: 45px;
+            justify-content: center;
+            font-size: 13px;
+            text-align: center;
+            color: #555;
+        }
+        .loginform .join-img{ /* 로그인 혜택 배너*/
+            position: absolute;
+            right: 0;
+            top:30px;
+            justify-content: center;
+            align-items: center;
+            width: 300px;
+            border-radius: 20px;
+        }
+        .loginform .join-img img{
+            border-radius: 20px;
+        }
+    </style>
+    <!-- CSS끝 -->
+</head>
+<body>
+    <div class="loginform"> <!--폼 전체 감싸는 박스-->
+        <form action="" method="post"> <!-- 로그인 창-->
+            <ul class="login">
+                <h2>로그인</h2>
+                <li><input type="text" placeholder="ID" onfocus="this.placeholder=''" onblur="this.placeholder='ID'"></li>
+                <li><input type="text" placeholder="PASSWORD" onfocus="this.placeholder=''" onblur="this.placeholder='PASSWORD'"></li>
+                <div class="check">
+                    <li><label for="ch1"><input type="checkbox" id="ch1">아이디 저장</label></li>
+                    <li><label for="ch2"><input type="checkbox" id="ch2">자동 로그인</label></li>
+                </div>
+                <li><a href="#none"><button type="button" id="lobtn" onclick="lobtn()">로그인</button></a></li>
+            </ul>
+            <ul class="finder">
+                <li><p>아이디찾기<span>|</span></p></li>
+                <li><p>비밀번호 찾기</p></li>
+                <li><p><span>|</span>회원가입</p></li>
+            </ul>
+            <fieldset> <!--SNS 로그인-->
+                <legend>SNS 간편로그인</legend>
+                <ul class="sns-icon">
+                    <li id="kaka"><a href="#none"><i class="fa-solid fa-comment"></i></a></li>
+                    <li id="naver"><a href="#none"><i class="fa-solid fa-n"></i></a></li>
+                    <li id="apple"><a href="#none"><i class="fa-brands fa-apple"></i></a></li>
+                </ul>
+            </fieldset>
+            <ul class="nolog">
+                <h4>비회원 주문조회</h4>
+                <li><input type="text" placeholder="주문자명" onfocus="this.placeholder=''" onblur="this.placeholder='주문자명'"></li>
+                <li><input type="text" placeholder="주문번호" onfocus="this.placeholder=''" onblur="this.placeholder='주문자번호'"></li>
+                <li><a href="#none"><button type="submit">확인</button></a></li>
+                <p>주문번호와 비밀번호를 잊으신 경우,<br/> 고객센터로 문의하여 주시기 바랍니다.</p>
+            </ul>
+        </form>
+        <div class="join-img"> <!--로그인 혜택 배너-->
+            <a href="#none"><img src="img/7c48a7ac2bdbd4659816efdb95fa8e70_33754.jpg" alt=""></a>
+            <a href="#none"><img src="img/766b02ddf26e07da55a3de3314f08ba3_39713.jpg" alt=""></a>
+        </div>
+    </div>
+    <!-- 로그인 페이지 끝 -->
+<script> // 출석체크 1일 포인트 팝업
+    let lobtn=document.getElementById('lobtn');
+    let logbtn={LOGIN:`출석체크 1일: 100pt`,
+        info:function(){
+        alert(`${this.LOGIN} 어서오세요.`)
+    } }
+    console.log(logbtn.LOGIN);
+    logbtn.info(lobtn);
+</script>
+</body>
+</html>
